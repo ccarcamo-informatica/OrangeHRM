@@ -1,10 +1,12 @@
 {
-  "name": "automatizar",
+  "name": "OrangeHRM",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:bdd": "bddgen && playwright test"
+  "test:bdd": "bddgen && playwright test",
+  "report:gerencia": "node generar-reporte.js",
+  "test:gerencia": "bddgen && playwright test & node generar-reporte.js"
   },
   "keywords": [],
   "author": "",
