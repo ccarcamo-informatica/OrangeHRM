@@ -9,6 +9,7 @@ node_modules/
 # Variables de entorno y credenciales (¡Muy importante!)
 .env
 .env.*
+!.env.example
 
 # Dependencias de Node.js
 node_modules/
@@ -29,4 +30,6 @@ dist/
 .DS_Store
 Thumbs.db
 
-!.env.example
+# Reportes Cucumber / Gerencia
+cucumber-report/
+reporte-gerencia/
